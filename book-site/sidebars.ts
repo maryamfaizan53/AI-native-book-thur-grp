@@ -40,7 +40,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'Module3/isaac-sim-synthetic-data',
         'Module3/isaac-ros-vslam-navigation',
-        'Module3/nav2-for-bipedal-humanoids',
+        'Module3/nav2-bipedal-humanoids',
       ],
     },
     {
