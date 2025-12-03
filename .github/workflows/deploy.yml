@@ -1,0 +1,39 @@
+name: Deploy Docusaurus site to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    name: Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm install
+        working-directory: ./book-site
+
+      - name: Build Docusaurus website
+        run: npm run build
+        working-directory: ./book-site
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./book-site/build
+          # The following lines are important for GitHub Pages deployments with a custom base URL
+          # If your baseUrl in docusaurus.config.js is not '/', you need to set this.
+          # For this project, baseUrl is '/physical-ai-humanoid-robotics-book/'
+          # so we publish to the 'gh-pages' branch and GitHub Pages will serve it from there.
+          user_name: github-actions[bot]
+          user_email: github-actions[bot]@users.noreply.github.com
