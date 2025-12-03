@@ -15,51 +15,51 @@ import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 const sidebars: SidebarsConfig = {
   // By default, Docusaurus generates a sidebar from the docs folder structure
   tutorialSidebar: [
-    '00-Introduction',
+    'introduction',
     {
       type: 'category',
       label: 'Module 1 – The Robotic Nervous System (ROS 2)',
       items: [
-        'Module1/01-ROS2-Nodes-Topics-Services',
-        'Module1/02-Bridging-Python-Agents-to-ROS',
-        'Module1/03-URDF-and-Humanoid-Description',
+        'Module1/ros2-nodes-topics-services',
+        'Module1/bridging-python-agents-to-ros',
+        'Module1/urdf-humanoid-description',
       ],
     },
     {
       type: 'category',
       label: 'Module 2 – The Digital Twin (Gazebo & Unity)',
       items: [
-        'Module2/04-Gazebo-Physics-and-Sensors',
-        'Module2/05-High-Fidelity-Simulation-in-Unity',
-        'Module2/06-Simulating-LiDAR-Depth-IMUs',
+        'Module2/gazebo-physics-sensors',
+        'Module2/unity-high-fidelity-simulation',
+        'Module2/simulating-lidar-depth-imus',
       ],
     },
     {
       type: 'category',
       label: 'Module 3 – The AI-Robot Brain (NVIDIA Isaac)',
       items: [
-        'Module3/07-Isaac-Sim-and-Synthetic-Data',
-        'Module3/08-Isaac-ROS-VSLAM-and-Navigation',
-        'Module3/09-Nav2-for-Bipedal-Humanoids',
+        'Module3/isaac-sim-synthetic-data',
+        'Module3/isaac-ros-vslam-navigation',
+        'Module3/nav2-for-bipedal-humanoids',
       ],
     },
     {
       type: 'category',
       label: 'Module 4 – Vision-Language-Action (VLA)',
       items: [
-        'Module4/10-Voice-to-Action-with-Whisper',
-        'Module4/11-LLM-Planning-to-ROS-Actions',
-        'Module4/12-Capstone-Autonomous-Humanoid',
+        'Module4/voice-to-action-whisper',
+        'Module4/llm-planning-ros-actions',
+        'Module4/capstone-autonomous-humanoid',
       ],
     },
     {
       type: 'category',
       label: 'Appendices',
       items: [
-        'Appendices/A-Hardware-Requirements',
-        'Appendices/B-Recommended-Edge-Kits',
-        'Appendices/C-Cloud-vs-On-Prem-Tradeoffs',
-        'Appendices/D-Troubleshooting-Common-Issues',
+        'Appendices/hardware-requirements',
+        'Appendices/recommended-edge-kits',
+        'Appendices/cloud-vs-on-prem-tradeoffs',
+        'Appendices/troubleshooting-common-issues',
       ],
     },
   ],
